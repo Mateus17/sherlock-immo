@@ -1,17 +1,17 @@
 {
-  "genere_le": "2026-11-29T12:07:28.587Z",
+  "genere_le": "2026-12-06T12:05:38.780Z",
   "types": {
     "maison": {
-      "lignes": 5094657,
+      "lignes": 5109954,
       "communes": 34964
     },
     "appartement": {
-      "lignes": 11375680,
-      "communes": 26007
+      "lignes": 11408555,
+      "communes": 26021
     },
     "immeuble": {
-      "lignes": 431448,
-      "communes": 11840
+      "lignes": 433611,
+      "communes": 11854
     }
   }
 }
